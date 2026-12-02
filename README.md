@@ -34,7 +34,7 @@
 |---|---|
 | [Portfólio](https://pedroprendim.com) | Meu site pessoal, com minha marca e trabalhos |
 | [Portfólio estilo Windows](https://windows.pedroprendim.com/) | Versão do meu portfólio com tema inspirado no Windows |
-| [Radar de leads](https://github.com/BeckerO01/radar-de-leads) | Radar de leads inteligente. |
+| _Nome do projeto_ | _Uma frase sobre o que faz e a tecnologia usada_ |
 
 ## 🔎 Estudando agora
 
@@ -42,11 +42,14 @@
 - Inteligência Artificial aplicada
 - Desenvolvimento web (front-end)
 
-## 📊 GitHub Stats
+## 📊 Atividade no GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=BeckerO01&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BeckerO01&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=BeckerO01&theme=tokyonight&hide_border=true" alt="Streak do GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2f81f7/BeckerO01" alt="Contribuições de BeckerO01" />
 </p>
 
 ## 📫 Contato
