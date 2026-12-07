@@ -34,7 +34,7 @@
 |---|---|
 | [Portfólio](https://pedroprendim.com) | Meu site pessoal, com minha marca e trabalhos |
 | [Portfólio estilo Windows](https://windows.pedroprendim.com/) | Versão do meu portfólio com tema inspirado no Windows |
-| _Nome do projeto_ | _Uma frase sobre o que faz e a tecnologia usada_ |
+| [Radar de leads](https://github.com/BeckerO01/radar-de-leads) | Radar de leads inteligente |
 
 ## 🔎 Estudando agora
 
